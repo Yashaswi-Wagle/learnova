@@ -6,7 +6,7 @@ from langchain_community.document_loaders import PyPDFLoader
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
-from langchain import 
+
 data =PyPDFLoader("document-loader/deeplearning.pdf")
 
 template = ChatPromptTemplate.from_messages(
